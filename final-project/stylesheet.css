@@ -111,14 +111,10 @@ blockquote {
     margin-bottom: 50px;
 }
 
-.sidebar-box {
-    background-color: #b5121b;
-    color: white;
-    text-align: center;
-    padding: 60px 15px;
+.sidebar img {
+    width: 100%;
+    height: auto;
     margin-bottom: 25px;
-    font-family: 'Roboto Slab', serif;
-    font-size: 22px;
 }
 
 .story-footer {
