@@ -9,7 +9,7 @@ body {
 }
 
 .navbar {
-    background-color: #b5121b;
+    background-color: #b5121b !important;
 }
 
 .navbar-brand,
