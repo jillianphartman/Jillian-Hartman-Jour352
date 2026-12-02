@@ -114,6 +114,17 @@ blockquote {
     margin-bottom: 50px;
 }
 
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar .story-photo {
+    width: 100%;
+    margin: 0;
+}
+
 .sidebar img {
     width: 100%;
     height: auto;
