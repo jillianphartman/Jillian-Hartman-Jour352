@@ -1,10 +1,25 @@
 body {
     background-color: white;
-    color: #222;
+    color: #222222;
+    font-family: 'Roboto', sans-serif;
 }
 
 .container {
     max-width: 1100px;
+}
+
+.navbar {
+    background-color: #b5121b;
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: white !important;
+}
+
+.navbar-brand {
+    font-family: 'Roboto Slab', serif;
+    font-weight: bold;
 }
 
 .story-header {
