@@ -23,12 +23,29 @@ body {
 }
 
 .story-header {
+    position: relative;
     text-align: center;
-    margin-top: 35px;
     margin-bottom: 45px;
 }
 
+.hero-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 85%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
 .story-header h1 {
+    font-family: 'Roboto Slab', serif;
     font-size: 42px;
     font-weight: bold;
     margin-bottom: 15px;
@@ -39,14 +56,26 @@ body {
     margin-top: 10px;
 }
 
+.read-button {
+    background-color: #b5121b;
+    color: white;
+    margin-top: 10px;
+}
+
+.read-button:hover {
+    background-color: #8f0e16;
+    color: white;
+}
+
 .chapter h2 {
+    font-family: 'Roboto Slab', serif;
     font-size: 30px;
     font-weight: bold;
     margin-bottom: 20px;
 }
 
 .chapter p {
-    font-family: Georgia, serif;
+    font-family: 'Roboto', sans-serif;
     font-size: 15px;
     line-height: 1.7;
     margin-bottom: 30px;
@@ -67,13 +96,33 @@ body {
     margin-top: 5px;
 }
 
+blockquote {
+    color: #b5121b;
+    font-family: 'Roboto Slab', serif;
+    font-size: 22px;
+    font-weight: bold;
+    border-left: 5px solid #b5121b;
+    padding: 15px;
+    margin: 35px 0;
+}
+
 .row {
     margin-top: 30px;
     margin-bottom: 50px;
 }
 
+.sidebar-box {
+    background-color: #b5121b;
+    color: white;
+    text-align: center;
+    padding: 60px 15px;
+    margin-bottom: 25px;
+    font-family: 'Roboto Slab', serif;
+    font-size: 22px;
+}
+
 .story-footer {
-    background-color: black;
+    background-color: #b5121b;
     color: white;
     text-align: center;
     padding: 30px 15px;
