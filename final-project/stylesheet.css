@@ -124,17 +124,18 @@ blockquote {
 .row {
     margin-top: 30px;
     margin-bottom: 50px;
+    align-items: stretch;
 }
 
 .sidebar {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
+    justify-content: space-between;
 }
 
 .sidebar .story-photo {
     width: 100%;
-    margin: 0 0 30px 0;
+    margin: 0;
 }
 
 .sidebar img {
@@ -147,7 +148,6 @@ blockquote {
     color: var(--caption-color);
     font-size: 14px;
     margin-top: 6px;
-    margin-bottom: 0;
 }
 
 .sidebar iframe {
