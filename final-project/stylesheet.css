@@ -209,6 +209,42 @@ blockquote {
     margin-top: 15px;
 }
 
+
+.catch-game {
+    background-color: var(--background-gray);
+    padding: 25px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.catch-game h3 {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#game-area {
+    position: relative;
+    height: 180px;
+    background-color: #dce8f0;
+    border: 2px solid var(--primary-color);
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#baseball {
+    position: absolute;
+    left: -50px;
+    top: 65px;
+    font-size: 35px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: none;
+    padding: 0;
+}
+
 #start-game {
     background-color: var(--primary-color);
     color: var(--light-color);
