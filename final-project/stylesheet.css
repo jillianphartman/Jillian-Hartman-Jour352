@@ -124,13 +124,14 @@ blockquote {
 .row {
     margin-top: 30px;
     margin-bottom: 50px;
+    align-items: stretch;
 }
 
 .sidebar {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    gap: 30px;
+    justify-content: space-between;
+    height: 100%;
 }
 
 .sidebar .story-photo {
