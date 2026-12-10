@@ -129,19 +129,26 @@ blockquote {
 .sidebar {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
 }
 
 .sidebar .story-photo {
     width: 100%;
-    margin: 0;
+    margin: 0 0 25px 0;
 }
 
 .sidebar img {
     width: 100%;
     height: auto;
-    margin-bottom: 25px;
 }
+
+.sidebar figcaption {
+    color: var(--caption-color);
+    font-size: 14px;
+    margin-top: 6px;
+    margin-bottom: 20px;
+}
+
 
 .story-footer {
     background-color: var(--primary-color);
