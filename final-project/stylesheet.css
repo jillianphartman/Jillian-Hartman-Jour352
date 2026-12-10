@@ -208,3 +208,20 @@ blockquote {
     color: var(--caption-color);
     margin-top: 15px;
 }
+
+#start-game {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#start-game:hover {
+    background-color: var(--primary-hover);
+}
+
+#game-result {
+    font-weight: bold;
+    margin-top: 15px;
+}

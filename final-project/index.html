@@ -214,6 +214,21 @@
                 <p>
                     <em>In case you're wondering: Four of the 17 home runs hit into the seats were caught in 2020. During the same two rounds of the 2019 postseason, four of 16 were caught.</em>
                 </p>
+                
+                <div class="catch-game">
+                    <h3>Can you catch the foul ball?</h3>
+                    <p>Click the button to send a foul ball flying into the stands. Try to catch it!</p>
+
+                    <button type="button" id="start-game">Try to catch it!</button>
+
+                    <div id="game-area">
+                        <button type="button" id="baseball" aria-label="Catch the baseball">
+                            ⚾
+                        </button>
+                </div>
+
+    <p id="game-result" aria-live="polite">Ready?</p>
+    </div>
 
             </section>
 
@@ -243,6 +258,51 @@
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const startButton = document.getElementById("start-game");
+        const baseball = document.getElementById("baseball");
+        const gameArea = document.getElementById("game-area");
+        const gameResult = document.getElementById("game-result");
+
+        let ballPosition;
+        let ballTimer;
+        let gameActive = false;
+
+        startButton.addEventListener("click", function() {
+            clearInterval(ballTimer);
+
+            ballPosition = -50;
+            gameActive = true;
+
+            baseball.style.display = "block";
+            baseball.style.left = ballPosition + "px";
+            gameResult.textContent = "Quick! Try to catch it!";
+
+            ballTimer = setInterval(function() {
+                ballPosition += 5;
+                baseball.style.left = ballPosition + "px";
+
+                if (ballPosition > gameArea.clientWidth) {
+                    clearInterval(ballTimer);
+                    baseball.style.display = "none";
+                    gameActive = false;
+                    gameResult.textContent = "You missed it! Better luck next time.";
+                }
+            }, 20);
+        });
+
+        baseball.addEventListener("click", function() {
+            if (gameActive) {
+                clearInterval(ballTimer);
+                baseball.style.display = "none";
+                gameActive = false;
+                gameResult.textContent = "You caught it! Nice grab!";
+            }
+        });
+    });
+    </script>
 
 </body>
 </html>
