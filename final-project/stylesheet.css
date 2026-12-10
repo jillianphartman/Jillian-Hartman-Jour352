@@ -1,7 +1,19 @@
+:root {
+    --primary-color: #b5121b;
+    --primary-hover: #8f0e16;
+    --dark-color: #222222;
+    --light-color: #ffffff;
+    --caption-color: #595959;
+    --background-gray: #f4f4f4;
+    --body-font: 'Roboto', sans-serif;
+    --heading-font: 'Roboto Slab', serif;
+    --spacing: 30px;
+}
+
 body {
-    background-color: white;
-    color: #222222;
-    font-family: 'Roboto', sans-serif;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    font-family: var(--body-font);
 }
 
 .container {
@@ -10,23 +22,23 @@ body {
 }
 
 .navbar {
-    background-color: #b5121b !important;
+    background-color: var(--primary-color) !important;
 }
 
 .navbar-brand,
 .navbar .nav-link {
-    color: white !important;
+    color: var(--light-color) !important;
 }
 
 .navbar-brand {
-    font-family: 'Roboto Slab', serif;
+    font-family: var(--heading-font);
     font-weight: bold;
 }
 
 .story-header {
     position: relative;
     text-align: center;
-    margin-top: 0px;
+    margin-top: 0;
     margin-bottom: 45px;
 }
 
@@ -44,11 +56,11 @@ body {
     left: 50%;
     width: 85%;
     transform: translate(-50%, -50%);
-    color: white;
+    color: var(--light-color);
 }
 
 .story-header h1 {
-    font-family: 'Roboto Slab', serif;
+    font-family: var(--heading-font);
     font-size: 42px;
     font-weight: bold;
     margin-bottom: 15px;
@@ -60,28 +72,28 @@ body {
 }
 
 .read-button {
-    background-color: #b5121b;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--light-color);
     margin-top: 10px;
 }
 
 .read-button:hover {
-    background-color: #8f0e16;
-    color: white;
+    background-color: var(--primary-hover);
+    color: var(--light-color);
 }
 
 .chapter h2 {
-    font-family: 'Roboto Slab', serif;
+    font-family: var(--heading-font);
     font-size: 30px;
     font-weight: bold;
     margin-bottom: 20px;
 }
 
 .chapter p {
-    font-family: 'Roboto', sans-serif;
+    font-family: var(--body-font);
     font-size: 15px;
     line-height: 1.7;
-    margin-bottom: 30px;
+    margin-bottom: var(--spacing);
 }
 
 .story-photo {
@@ -94,17 +106,17 @@ body {
 }
 
 .story-photo figcaption {
-    color: #999;
+    color: var(--caption-color);
     font-size: 14px;
     margin-top: 5px;
 }
 
 blockquote {
-    color: #b5121b;
-    font-family: 'Roboto Slab', serif;
+    color: var(--primary-color);
+    font-family: var(--heading-font);
     font-size: 22px;
     font-weight: bold;
-    border-left: 5px solid #b5121b;
+    border-left: 5px solid var(--primary-color);
     padding: 15px;
     margin: 35px 0;
 }
@@ -132,8 +144,8 @@ blockquote {
 }
 
 .story-footer {
-    background-color: #b5121b;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--light-color);
     text-align: center;
     padding: 30px 15px;
     width: 100%;
@@ -141,5 +153,58 @@ blockquote {
 
 .story-footer p {
     margin: 8px;
-    color: white;
+    color: var(--light-color);
+}
+
+.comparison {
+    background-color: var(--background-gray);
+    padding: 25px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.comparison h3 {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.comparison-buttons {
+    margin: 20px 0;
+}
+
+.year-button {
+    background-color: var(--light-color);
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 10px 25px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.year-button.active,
+.year-button:hover {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.comparison-result {
+    padding: 20px;
+    background-color: var(--light-color);
+}
+
+.comparison-result h4 {
+    font-family: var(--heading-font);
+    font-size: 28px;
+}
+
+.comparison-result p {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.source-note {
+    font-size: 12px;
+    color: var(--caption-color);
+    margin-top: 15px;
 }
